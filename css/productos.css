@@ -1,0 +1,40 @@
+@charset "UTF-8";
+.bg_babyblue {
+	background-color: #95B1EE;
+}
+.bg_darkblue {
+	background-color: #364C84;
+}
+.bg_verde {
+	background-color: #e5e593;
+}
+.btn_verde {
+	background-color: #E5E593;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+}
+
+
+h1, h2, .navbar-brand {
+  font-family: 'Borel', cursive;
+  font-size: 32px;
+	color: #E26A85;
+}
+i {
+  color: #E5E593;
+}
+i:hover {
+  color: #E26A85; 
+}
+.btn-baby {
+  background-color: #8FA9EA;
+  border: none;
+  color: white;
+}
+
+.btn-baby:hover {
+  background-color: #E5E593;
+  color: white;
+}
